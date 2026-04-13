@@ -1,0 +1,3 @@
+{"episode": 200, "eval_mean": -121534.0, "eval_std": 173806.22614183495, "eval_min": -424806.0, "eval_max": 7024.0}
+{"episode": 200, "eval_mean": -383554.0, "eval_std": 13719.213522161781, "eval_min": -399756.0, "eval_max": -358918.0}
+{"episode": 400, "eval_mean": -320737.8333333333, "eval_std": 144516.52393690334, "eval_min": -394748.0, "eval_max": 2154.0}
